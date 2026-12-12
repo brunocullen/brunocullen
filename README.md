@@ -1,16 +1,14 @@
-## Hi there 👋
+# Bruno Cullen
 
-<!--
-**brunocullen/brunocullen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior product designer with 20 years across tech, marketing and audiovisual. I do not start with the interface. I start with the problem.
 
-Here are some ideas to get you started:
+**Portfolio:** [brunocullen.github.io/portfolio](https://brunocullen.github.io/portfolio/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Featured cases: PlaceRH, Agora é Manchete, SolarView and INPE. Complete cases, from problem to result.
+
+- Product Design, UX/UI and Design Systems
+- Platforms, dashboards and onboarding video
+- Motion design and video editing
+- Author of the bilingual children's book *Milo and His Box / Milo y Su Caja*
+
+Open to senior roles and freelance projects.
